@@ -3,7 +3,7 @@
 - [The Netherlands][netherlands]
     - [Buscando Moradia][nl_housing]
     - [Carteira de Motorista][nl_drivers_license]
-    - [Visitando os Paíese Baixos][nl_visiting]
+    - [Visitando os Países Baixos][nl_visiting]
 
 [home]: https://github.com/luizvbo/brazil-tech-expats/wiki
 [netherlands]: https://github.com/luizvbo/brazil-tech-expats/wiki/The-Netherlands
